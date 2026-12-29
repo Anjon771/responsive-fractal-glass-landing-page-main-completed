@@ -1,30 +1,20 @@
-# Responsive Fractal Glass Landing Page 
+# Toolbox
 
-This project is part of a step-by-step YouTube tutorial in which we build a responsive fractal glass landing page from scratch using HTML, CSS and JavaScript.
+A page for small smart tools that come out of a box as you scroll. It works on phones and computers.
 
-## [Watch it on YouTube](https://youtu.be/gEl6GkBmGic)
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-## 📌 Project Features
-- Fully responsive fractal glass home landing page (Mobile First Methodology).
-- Clear and semantic HTML structure.
-- Use of CSS variables and modern JavaScript functions.
-- Smooth animations with GSAP.
-- Elegant glides with Swiper Js.
-- Compatible with all modern browsers and devices.
+## Run it
 
-## 📦 Download the resources directly
-1. Click the green **code** button.
-2. Click **Download ZIP**.
-3. Extract the ZIP file and open the project in your code editor.
+Open `index.html` in a browser. There is nothing to install.
 
-## 📥 Clone or Fork the repository
-You can **clone** the repository to your local machine or **fork** it in your GitHub account to get all the project's resources.
+## Change it
 
-```bash
-# Clone the repository using HTTPS
-git clone https://github.com/bedimcode/responsive-fractal-glass-landing-page.git
-```
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
-Designed & developed with ❤️ by **[Bedimcode](https://www.youtube.com/@Bedimcode)**
+This is a demo. Orders are not sent anywhere.
 
-![preview img](/preview.png)
+## Source
+
+Based on the original tutorial project by [Bedimcode](https://youtu.be/gEl6GkBmGic). The page, styles and scripts were rewritten; the images come from the original.

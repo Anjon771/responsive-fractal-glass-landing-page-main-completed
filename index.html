@@ -1,41 +1,59 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="description" content="Futuristic AI landing page inspired by fractal glass design. A sleek, modern interface that reflects intelligence, transparency, and next-generation artificial intelligence technology.">
-      <meta name="robots" content="index, follow">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toolbox | Smart tools in one box</title>
+<meta name="description" content="A page for a box of small smart tools. The box opens as you scroll and the tools come out one by one.">
+<link rel="icon" href="img/box.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main"><img src="img/box.webp" alt="" width="362" height="420">Toolbox</a>
+  <nav aria-label="Main"><a href="#make">Open it</a><a href="#menu">Tools</a><a href="#about">How it works</a><a href="#find">Prices</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="glass" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i><i style="--n:10"></i><i style="--n:11"></i><i style="--n:12"></i><i style="--n:13"></i><i style="--n:14"></i><i style="--n:15"></i></div>
+  <h1><span><i>Small tools,</i></span> <span><i>one box</i></span></h1>
+  <div class="say"><p>Writing, search, charts and answers, all connected. Take only what you need.</p><a class="btn" href="#menu">Pick your tools</a></div>
+</div></section>
 
-      <!--=============== FAVICON ===============-->
-      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><path d="M80 330H520V400H80Z" fill="#3a1a08"/><g class="tl" data-x="150"><image href="img/pen.webp" x="-56.0" y="-138" width="112" height="138"/></g><g class="tl" data-x="252"><image href="img/find.webp" x="-56.0" y="-112" width="112" height="112"/></g><g class="tl" data-x="356"><image href="img/chart.webp" x="-56.0" y="-126" width="112" height="126"/></g><g class="tl" data-x="456"><image href="img/chat.webp" x="-56.0" y="-104" width="112" height="104"/></g><rect x="70" y="364" width="460" height="210" rx="26" fill="#ff7a1a"/><rect x="70" y="364" width="460" height="46" rx="20" fill="#d95f08"/><rect x="262" y="392" width="76" height="62" rx="12" fill="#fff3e8"/><circle cx="300" cy="423" r="11" fill="#1a0d05"/><g id="lid"><path d="M220 300v-34q0-22 22-22h116q22 0 22 22v34" fill="none" stroke="#fff3e8" stroke-width="20"/><rect x="62" y="296" width="476" height="76" rx="24" fill="#ffa65c"/></g></svg></div>
+  <div><h2>Open it</h2><ol id="steps">
+    <li><h3>A pen</h3><p>It writes the first draft, you write the good one.</p></li>
+    <li><h3>A magnifier</h3><p>Ask in your own words. It shows where it looked.</p></li>
+    <li><h3>A chart</h3><p>Drop a table in, get a picture out.</p></li>
+    <li><h3>And a voice</h3><p>It answers your customers while you have lunch.</p></li>
+  </ol></div>
+</div></div></section>
 
-      <!--=============== REMIXICONS ===============-->
-      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css">
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Tools</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
-
-      <title>Fractal Glass AI Landing Page | Bedimcode</title>
-   </head>
-   <body>
-      <!--==================== HEADER ====================-->
-      <header class="header" id="header">
-         
-      </header>
-
-      <!--==================== MAIN ====================-->
-      <main class="main">
-         <!--==================== HOME ====================-->
-         <section class="home">
-            
-         </section>
-      </main>
-
-      <!--=============== GSAP ===============-->
-      <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
-      <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/SplitText.min.js"></script>
-
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">They talk to each other</h2><p class="rise">The finder gives the writer its facts. The chart maker sends its picture to the mail. You press one button.</p><p class="rise">Your files stay yours. Nothing is used for training.</p></div>
+  <div class="pic2 rise"><div class="tile"><img src="img/plug.webp" alt="A plug" width="276" height="420" loading="lazy"></div></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><div class="tile t2"><img src="img/box.webp" alt="An open box" width="362" height="420" loading="lazy"></div></div>
+  <div><h2 class="rise">Pay per tool</h2><p class="rise">Every price is per month. Add a tool on Monday, put it back on Friday. The box itself is free.</p><p class="rise"><a class="btn" href="#menu">Pick your tools</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(17.5vw,280px)"><span style="--i:0">T</span><span style="--i:1">o</span><span style="--i:2">o</span><span style="--i:3">l</span><span style="--i:4">b</span><span style="--i:5">o</span><span style="--i:6">x</span></p><div class="wrap foot"><p>Put them back when you are done.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your box</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Ask for early access</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
